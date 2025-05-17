@@ -1,0 +1,1 @@
+This IoT project monitors air quality using an ESP32 with PM5003 (PM1.0/2.5/10), MQ-2 (LPG/smoke), and MQ-7 (CO) sensors. Data is sent to ThingSpeak for real-time cloud logging, enabling remote visualization and analysis. The system helps track pollution levels, providing actionable insights for environmental awareness and public health improvement.
